@@ -40,8 +40,8 @@ export default function RefundPolicyPage() {
         </p>
         <p>
           환불·반품 문의: 갤러리 루모라 고객센터 ·{" "}
-          <a href="tel:010-5616-8835" className="hover:text-ink hover:underline">
-            010-5616-8835
+          <a href="tel:070-8019-1656" className="hover:text-ink hover:underline">
+            070-8019-1656
           </a>{" "}
           ·{" "}
           <a href="mailto:versoi.labs@gmail.com" className="hover:text-ink hover:underline">
